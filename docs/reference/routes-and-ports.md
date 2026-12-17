@@ -7,7 +7,6 @@
 | https://orbit.decaneva.cloud | imperium | 5173 |
 | https://imperium.decaneva.cloud (legacy) | imperium | 5173 |
 | https://stats.decaneva.cloud | stats | 8000 |
-| https://tailcoat.decaneva.cloud | tailcoat | 80 |
 | https://sso.decaneva.cloud | authentik-sso | 9000 |
 
 Routes are defined in `config/routes.json`: hostname, unique service alias,

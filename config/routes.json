@@ -18,6 +18,13 @@
     "body_size": "81m"
   },
   {
+    "name": "orbit",
+    "domain": "orbit.decaneva.cloud",
+    "upstream": "imperium:5173",
+    "certificate": "orbit.decaneva.cloud",
+    "body_size": "20m"
+  },
+  {
     "name": "imperium",
     "domain": "imperium.decaneva.cloud",
     "upstream": "imperium:5173",
@@ -32,11 +39,11 @@
     "body_size": "20m"
   },
   {
-    "name": "tailcoat",
-    "domain": "tailcoat.decaneva.cloud",
-    "upstream": "tailcoat:80",
-    "certificate": "tailcoat.decaneva.cloud",
-    "body_size": "20m"
+    "name": "botc",
+    "domain": "botc.decaneva.cloud",
+    "upstream": "botc:3100",
+    "certificate": "botc.decaneva.cloud",
+    "body_size": "1m"
   },
   {
     "name": "sso",

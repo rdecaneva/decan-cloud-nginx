@@ -20,7 +20,6 @@ explicit WAF/CDN coverage confirmation for all routes below.
 | orbit.decaneva.cloud | imperium:5173 | Orbit: decanID login, registration, callback, logout, game updates |
 | imperium.decaneva.cloud (legacy) | imperium:5173 | Legacy browser sessions and OAuth callbacks |
 | stats.decaneva.cloud | stats:8000 | Authentication and authorized data access |
-| tailcoat.decaneva.cloud | tailcoat:80 | Existing OAuth issuer and client redirects |
 | sso.decaneva.cloud | authentik-sso:9000 | OIDC discovery, token exchange, enrollment, email verification |
 
 Record the WAF generation (GoDaddy supports differing product generations),
