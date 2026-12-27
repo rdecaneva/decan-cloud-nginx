@@ -1,5 +1,6 @@
-FROM nginx:1.30.7-trixie
+FROM nginx:1.30.9-trixie
 RUN apt-get update \
+    && apt-get upgrade -y \
     && apt-get install -y --no-install-recommends python3 certbot openssl curl \
     && rm -rf /var/lib/apt/lists/*
 COPY scripts /opt/proxy
