@@ -47,7 +47,6 @@ Do not delete volumes during upgrades, run multiple certificate writers against 
 | `scripts/check-routes.py` | Checks HTTP redirects and HTTPS responses. Flags: `--trusted`, `--public`, `--address ORIGIN_IP`. Stats intentionally requires authentication; SSO can redirect to its login flow. |
 | `scripts/connect-services.sh` | Attaches the currently deployed containers to `decan-cloud-services` without recreating them. |
 | `scripts/cutover.sh` | Validates nginx, stops the previous MTG proxy, starts shared ingress, and verifies the MTG endpoint with retries. Restores the previous proxy on failure. |
-| `scripts/update-tailcoat-clients.py` | Documents the one-time in-place Tailcoat migration; reads credentials from a read-only file and never prints them. |
 | `scripts/runtime.py` | Runtime for the certificate writer and nginx replicas: loads `config/routes.json` and performs validated automatic reloads. |
 | `ha/keepalived.conf.example` | Example Keepalived/VRRP floating-IP configuration. |
 | `ha/check-decan-ingress.example` | Example health check (installed as `/usr/local/sbin/check-decan-ingress`) that verifies a real end-to-end ingress request, for Keepalived. |
